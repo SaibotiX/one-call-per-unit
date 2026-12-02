@@ -1,0 +1,15 @@
+{
+  "course": "<Course>",
+  "deck": "<Course>",
+  "language": "English",
+  "expert": "a lecturer in <field>",
+  "audience": "university students of <field>",
+  "page_word": "slide",
+  "summary_focus": "",
+  "exam_style": "",
+  "exam_info": "",
+  "past_exams": "",
+  "formats": {"open": {}, "sc": {}, "mc": {"vary": true}, "order": {}},
+  "max_questions": 4,
+  "figures": []
+}

@@ -1,0 +1,14 @@
+.api_key
+/.venv/
+/_template/jobs/*/cache/
+/_template/jobs/*/logs/
+/_template/jobs/*/output/
+/_template/jobs/*/results/
+/tasks/**/cache/
+/tasks/**/exam/
+/tasks/**/jobs/
+/tasks/**/logs/
+/tasks/**/output/
+/tasks/**/reference/
+/tasks/**/results/
+__pycache__/

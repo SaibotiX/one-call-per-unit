@@ -1,0 +1,2 @@
+{"id": "u1", "label": "Example unit 1", "text": "Replace input/ with the real input. This file only exists so that --dry-run works out of the box."}
+{"id": "u2", "label": "Example unit 2", "text": "Each line is one unit with a stable id."}

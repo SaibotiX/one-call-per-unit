@@ -1,0 +1,9 @@
+# Core engine
+anthropic
+# PDF input (core/pdfpages.py, ExamPrep)
+pymupdf
+# Anki .apkg input (core/apkg_read.py)
+zstandard
+# Outputs: PDFs (ExamPrep) and Anki decks
+reportlab
+genanki
